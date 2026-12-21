@@ -63,7 +63,7 @@ pytest-mock==3.17.0
     # via -r requirements-dev.in
 pytokens==0.4.1
     # via black
-ruff==0.17.7
+ruff==0.17.8
     # via -r requirements-dev.in
 tomli==2.5.0
     # via
