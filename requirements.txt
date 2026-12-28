@@ -102,7 +102,7 @@ pyjwt==2.15.1
     # via
     #   mcp
     #   pal-mcp-server (pyproject.toml)
-python-dotenv==1.2.4
+python-dotenv==1.2.5
     # via
     #   pal-mcp-server (pyproject.toml)
     #   pydantic-settings
